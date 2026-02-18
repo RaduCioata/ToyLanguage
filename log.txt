@@ -1,0 +1,273 @@
+Id: 4
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB184B0>]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.VarDeclStmt object at 0x000001925BAC2C30>, <src.model.statement.CompStmt object at 0x000001925BB18050>]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.VarDeclStmt object at 0x000001925BAC2C30>, <src.model.statement.CompStmt object at 0x000001925BB18050>]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB18050>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BB327B0>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB18050>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BB327B0>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.NewStmt object at 0x000001925BB31BE0>, <src.model.statement.CompStmt object at 0x000001925BB057C0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BB327B0>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.NewStmt object at 0x000001925BB31BE0>, <src.model.statement.CompStmt object at 0x000001925BB057C0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BB327B0>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB057C0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB057C0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.ForkStmt object at 0x000001925BB31D30>, <src.model.statement.PrintStmt object at 0x000001925BB0DF30>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.ForkStmt object at 0x000001925BB31D30>, <src.model.statement.PrintStmt object at 0x000001925BB0DF30>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.PrintStmt object at 0x000001925BB0DF30>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB05130>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[<src.model.statement.PrintStmt object at 0x000001925BB0DF30>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.CompStmt object at 0x000001925BB05130>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 4
+ExeStack:
+[]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.WriteHeapStmt object at 0x000001925BB317F0>, <src.model.statement.PrintStmt object at 0x000001925BB0DCD0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.WriteHeapStmt object at 0x000001925BB317F0>, <src.model.statement.PrintStmt object at 0x000001925BB0DCD0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BA97D50>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.PrintStmt object at 0x000001925BB0DCD0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BAAFBD0>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[<src.model.statement.PrintStmt object at 0x000001925BB0DCD0>]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BAAFBD0>}
+----------------------------------------------------
+
+Id: 5
+ExeStack:
+[]
+SymTable:
+{'a': <src.model.value.RefValue object at 0x000001925BAB7750>}
+Out:
+[<src.model.value.IntValue object at 0x000001925BA97D50>, <src.model.value.IntValue object at 0x000001925BAAFBD0>]
+FileTable:
+{}
+Heap:
+{1: <src.model.value.IntValue object at 0x000001925BAAFBD0>}
+----------------------------------------------------
+
